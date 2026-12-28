@@ -15,7 +15,7 @@ type Project = {
 export default function Projects() {
   const projects: Project[] = [
     {
-      title: "Reservation System",
+      title: "BookFlow - Reservation System",
       category: "FullStack / UI / Dashboard / Database",
       image: "images/Reservation_pic.jpg",
       website: "https://bookflow.poomsan.site/landingPage",
@@ -29,11 +29,11 @@ export default function Projects() {
       github: "https://github.com/Poomsanthong/Restaurant_Website",
     },
     {
-      title: "Apple Website Clone",
-      category: "Three.js / Gsap / Vite / Zustand ",
-      image: "images/Apple_pic.jpg",
-      website: "https://apple.poomsan.site/",
-      github: "https://github.com/Poomsanthong/Apple-website",
+      title: "Vestra - Personal Wardrobe",
+      category: "FullStack / UI / Dashboard / Database",
+      image: "images/vestra_Logo.png",
+      website: "https://vestra-five-gamma.vercel.app/",
+      github: "https://github.com/Poomsanthong/vestra",
     },
   ];
   return (
